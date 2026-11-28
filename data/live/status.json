@@ -19,7 +19,7 @@
       "scoped_candidate_count": 120,
       "timeout_seconds": 8,
       "warnings": [
-        "https://www.turnermotorsport.com/BMW-Z3: HTTPError: 403 Client Error: Forbidden for url: https://www.turnermotorsport.com/BMW-Z3"
+        "robots denied/unavailable: https://www.turnermotorsport.com/BMW-Z3"
       ]
     },
     "curated": {
@@ -68,30 +68,30 @@
       "pruned_invalid_nhtsa": 0,
       "rejected_make_mismatch": 0,
       "requests": 12,
-      "rows_seen": 49,
+      "rows_seen": 89,
       "vehicle_count": 609,
       "warnings": []
     },
     "web_product": {
       "enabled": true,
-      "fresh_pages_skipped": 6,
-      "offer_count": 112,
-      "pages_checked": 137,
+      "fresh_pages_skipped": 137,
+      "offer_count": 6,
+      "pages_checked": 6,
       "refresh_hours": 24,
-      "robots_origins_checked": 3,
-      "source_count": 137,
+      "robots_origins_checked": 2,
+      "source_count": 6,
       "warnings": [
-        "https://www.turnermotorsport.com/p-2765-coolant-expansion-tank-e53-x5-z3/: HTTPError: 403 Client Error: Forbidden for url: https://www.turnermotorsport.com/p-2765-coolant-expansion-tank-e53-x5-z3/",
-        "https://www.turnermotorsport.com/p-339093-complete-cooling-system-overhaul-package-1999-2002-z3-23-25i-28-30/: HTTPError: 403 Client Error: Forbidden for url: https://www.turnermotorsport.com/p-339093-complete-cooling-system-overhaul-package-1999-2002-z3-23-25i-28-30/",
-        "https://www.turnermotorsport.com/p-583489-turner-motorsport-stainless-steel-brake-lines-complete-kit/: HTTPError: 403 Client Error: Forbidden for url: https://www.turnermotorsport.com/p-583489-turner-motorsport-stainless-steel-brake-lines-complete-kit/",
-        "https://www.turnermotorsport.com/p-19210-11531716642-genuine-bmw-part/: HTTPError: 403 Client Error: Forbidden for url: https://www.turnermotorsport.com/p-19210-11531716642-genuine-bmw-part/",
-        "https://www.turnermotorsport.com/p-19209-upper-radiator-hose-z3-23-25i-28-30i/: HTTPError: 403 Client Error: Forbidden for url: https://www.turnermotorsport.com/p-19209-upper-radiator-hose-z3-23-25i-28-30i/",
-        "https://www.turnermotorsport.com/p-6939-heater-inlet-pipe-e46-e39-e53-e83-e85-z3/: HTTPError: 403 Client Error: Forbidden for url: https://www.turnermotorsport.com/p-6939-heater-inlet-pipe-e46-e39-e53-e83-e85-z3/",
-        "https://www.turnermotorsport.com/p-3674-hr-front-sway-bar-e36-z3/: HTTPError: 403 Client Error: Forbidden for url: https://www.turnermotorsport.com/p-3674-hr-front-sway-bar-e36-z3/",
-        "https://www.turnermotorsport.com/p-338371-double-shear-selector-rod-dssr-389mm/: HTTPError: 403 Client Error: Forbidden for url: https://www.turnermotorsport.com/p-338371-double-shear-selector-rod-dssr-389mm/",
-        "https://www.turnermotorsport.com/BMW-Z3/c-827-bmw-control-arm-bushings: HTTPError: 403 Client Error: Forbidden for url: https://www.turnermotorsport.com/BMW-Z3/c-827-bmw-control-arm-bushings",
-        "https://www.turnermotorsport.com/BMW-Z3/c-664-bmw-clutch-pedal-parts: HTTPError: 403 Client Error: Forbidden for url: https://www.turnermotorsport.com/BMW-Z3/c-664-bmw-clutch-pedal-parts",
-        "https://www.turnermotorsport.com/p-338909-hr-sport-spring-bilstein-sport-shock-package-z3-non-m/: HTTPError: 403 Client Error: Forbidden for url: https://www.turnermotorsport.com/p-338909-hr-sport-spring-bilstein-sport-shock-package-z3-non-m/",
+        "robots denied/unavailable: https://www.turnermotorsport.com/p-2765-coolant-expansion-tank-e53-x5-z3/",
+        "robots denied/unavailable: https://www.turnermotorsport.com/p-339093-complete-cooling-system-overhaul-package-1999-2002-z3-23-25i-28-30/",
+        "robots denied/unavailable: https://www.turnermotorsport.com/p-583489-turner-motorsport-stainless-steel-brake-lines-complete-kit/",
+        "robots denied/unavailable: https://www.turnermotorsport.com/p-19210-11531716642-genuine-bmw-part/",
+        "robots denied/unavailable: https://www.turnermotorsport.com/p-19209-upper-radiator-hose-z3-23-25i-28-30i/",
+        "robots denied/unavailable: https://www.turnermotorsport.com/p-6939-heater-inlet-pipe-e46-e39-e53-e83-e85-z3/",
+        "robots denied/unavailable: https://www.turnermotorsport.com/p-3674-hr-front-sway-bar-e36-z3/",
+        "robots denied/unavailable: https://www.turnermotorsport.com/p-338371-double-shear-selector-rod-dssr-389mm/",
+        "robots denied/unavailable: https://www.turnermotorsport.com/BMW-Z3/c-827-bmw-control-arm-bushings",
+        "robots denied/unavailable: https://www.turnermotorsport.com/BMW-Z3/c-664-bmw-clutch-pedal-parts",
+        "robots denied/unavailable: https://www.turnermotorsport.com/p-338909-hr-sport-spring-bilstein-sport-shock-package-z3-non-m/",
         "https://flyinmiata.com/products/reroute-upright-radiator-adapter-hose-kit: HTTPError: 404 Client Error: Not Found for url: https://flyinmiata.com/products/reroute-upright-radiator-adapter-hose-kit"
       ]
     },
@@ -121,13 +121,13 @@
   "expanded_fitment_count": 2619,
   "fitment_rule_count": 102,
   "fitment_warnings": [],
-  "generated_at": "2026-11-28T07:54:40Z",
+  "generated_at": "2026-11-28T20:07:21Z",
   "matched_fitment_rule_count": 102,
   "mode": "deterministic_no_ai",
   "offer_count": 165,
   "ok": false,
   "platform_count": 7,
-  "price_history_count": 6882,
+  "price_history_count": 6888,
   "review_queue_count": 66,
   "source_count": 1437,
   "vehicle_count": 609
