@@ -66,9 +66,9 @@
       "enabled": true,
       "passenger_car_only": true,
       "pruned_invalid_nhtsa": 0,
-      "rejected_make_mismatch": 0,
+      "rejected_make_mismatch": 12,
       "requests": 12,
-      "rows_seen": 89,
+      "rows_seen": 70,
       "vehicle_count": 609,
       "warnings": []
     },
@@ -96,9 +96,9 @@
       ]
     },
     "youtube": {
-      "count": 51,
+      "count": 26,
       "enabled": true,
-      "fresh_parts_skipped": 111,
+      "fresh_parts_skipped": 136,
       "max_searches": 25,
       "quota_cooldown_active": false,
       "quota_cooldown_hours": 12,
@@ -121,7 +121,7 @@
   "expanded_fitment_count": 2619,
   "fitment_rule_count": 102,
   "fitment_warnings": [],
-  "generated_at": "2026-12-04T20:53:24Z",
+  "generated_at": "2026-12-05T07:50:19Z",
   "matched_fitment_rule_count": 102,
   "mode": "deterministic_no_ai",
   "offer_count": 165,
@@ -129,6 +129,6 @@
   "platform_count": 7,
   "price_history_count": 7467,
   "review_queue_count": 66,
-  "source_count": 1495,
+  "source_count": 1500,
   "vehicle_count": 609
 }
