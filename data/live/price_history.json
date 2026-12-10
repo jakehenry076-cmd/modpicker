@@ -79318,5 +79318,75 @@
     "price": 1129.0,
     "shipping": null,
     "vendor": "Flyin' Miata"
+  },
+  {
+    "captured_at": "2026-12-10T03:06:05Z",
+    "id": "f69cbdbd4a567c8cda37:2026-12-10",
+    "in_stock": true,
+    "offer_id": "f69cbdbd4a567c8cda37",
+    "part_id": "auto-19fd00b5b41dfa6102d1",
+    "price": 1129.0,
+    "shipping": null,
+    "vendor": "Flyin' Miata"
+  },
+  {
+    "captured_at": "2026-12-10T03:06:06Z",
+    "id": "1746b6fea197aecaf155:2026-12-10",
+    "in_stock": true,
+    "offer_id": "1746b6fea197aecaf155",
+    "part_id": "auto-82efb93cff391e8cc7f0",
+    "price": 71.99,
+    "shipping": null,
+    "vendor": "Flyin' Miata"
+  },
+  {
+    "captured_at": "2026-12-10T03:06:05Z",
+    "id": "3e130923a243f1ca591b:2026-12-10",
+    "in_stock": true,
+    "offer_id": "3e130923a243f1ca591b",
+    "part_id": "auto-8ebb2dc4ffa2ed8e1066",
+    "price": 87.99,
+    "shipping": null,
+    "vendor": "Flyin' Miata"
+  },
+  {
+    "captured_at": "2026-12-10T03:06:05Z",
+    "id": "b1becd3b38b515c65df2:2026-12-10",
+    "in_stock": true,
+    "offer_id": "b1becd3b38b515c65df2",
+    "part_id": "auto-9ea14a28e334bce53eb2",
+    "price": 1210.56,
+    "shipping": null,
+    "vendor": "Flyin' Miata"
+  },
+  {
+    "captured_at": "2026-12-10T03:06:05Z",
+    "id": "ddbf29e7e52d0362b463:2026-12-10",
+    "in_stock": false,
+    "offer_id": "ddbf29e7e52d0362b463",
+    "part_id": "auto-af5b08958b2bf47415c6",
+    "price": 119.0,
+    "shipping": null,
+    "vendor": "Flyin' Miata"
+  },
+  {
+    "captured_at": "2026-12-10T03:06:06Z",
+    "id": "e2dc74cb65952de9d213:2026-12-10",
+    "in_stock": true,
+    "offer_id": "e2dc74cb65952de9d213",
+    "part_id": "auto-c0f2c9ecbb161aaa2932",
+    "price": 7.59,
+    "shipping": null,
+    "vendor": "Flyin' Miata"
+  },
+  {
+    "captured_at": "2026-12-10T03:06:06Z",
+    "id": "20774918837f157a86ec:2026-12-10",
+    "in_stock": false,
+    "offer_id": "20774918837f157a86ec",
+    "part_id": "auto-c9f64ad607b86b1a6a4b",
+    "price": 34.99,
+    "shipping": null,
+    "vendor": "Flyin' Miata"
   }
 ]
